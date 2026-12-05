@@ -18,6 +18,12 @@ Every device applies these five rule sets in order. On Windows and WSL they come
 
 The ads rule comes from [`vilavpn/meta-rules-dat`](https://github.com/vilavpn/meta-rules-dat/tree/sing/geo/geosite). The other four files are built by this repository's [GitHub Actions workflow](../.github/workflows/build-rules.yml). The combined `hk-ai-blocked.srs` example in the README is a separate setup option.
 
+## Cursor and Gemini Notebook routing
+
+Cursor's service domains (`cursor.com`, `cursor.sh`, `cursorapi.com`, and `cursorvm.com`, including subdomains) are explicitly proxied in the supplement. Keep only `cursor-cdn.com` and the exact hosts `downloads.cursor.com` and `marketplace.cursorapi.com` direct for downloads and extensions. The direct whitelist takes precedence over the supplement; do not restore the broad Cursor whitelist. This is domain-based routing, so it applies to first-party and third-party model requests that share the same endpoint.
+
+Gemini Notebook's REST API and MCP endpoint (`notebook.googleapis.com`) are explicitly proxied alongside the existing NotebookLM hosts. The current upstream rule set also proxies `gemini.google.com` and relevant Gemini API domains. Account eligibility, feature rollout, and server-side calls are not controlled by these route rules.
+
 ## Windows
 
 VilaNet CLI runs with `--no-tun` as the shared proxy exit on a loopback listener. A separate sing-box instance owns the TUN adapter and applies the routing rules. Two startup scheduled tasks, `VilaNetCLI` and `VilaNetSingBox`, start them at boot, and the VilaNet GUI no longer starts automatically. This replaced the GUI because the GUI connects only after login, so restored apps such as Claude and Codex sometimes sent requests before the VPN was ready. The official CLI Windows service was not used because it hit SCM startup timeouts.
@@ -42,7 +48,7 @@ FakeIP was turned off (RealIP mode) on 2026-11-09 because WhatsApp media and sti
 
 ## Updating a rule
 
-1. Add manually maintained proxy domains to [`supplement.json`](../supplement.json). The [`build_four_layer.py`](../scripts/build_four_layer.py) builder compiles that source into `ai-supplement.srs`.
+1. Add manually maintained proxy domains to [`supplement.json`](../supplement.json) and remove any conflicting entries from [`hk-ai-whitelist.json`](../hk-ai-whitelist.json). The [`build_four_layer.py`](../scripts/build_four_layer.py) builder compiles these sources directly into `ai-supplement.srs` and `hk-ai-whitelist.srs`.
 2. Publish the reviewed change and check that `main` contains the rebuilt `.srs` file.
 3. Windows and WSL use remote rule sets that check for updates every hour. A local file and the persistent cache keep the rules available at startup before the first download. To apply a change immediately, reload `VilaNetSingBox` on Windows or restart `vilanet-sb.service` in WSL. On the Mac and iPhone, reconnect VilaNet.
 4. Verify that the application uses the expected route.

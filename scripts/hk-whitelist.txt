@@ -5,8 +5,10 @@
 
 # --- GitHub Copilot ---
 copilot
-# --- Cursor ---
-cursor
+# --- Cursor 静态资源 / 下载及扩展市场（API、Web Agent、Cloud Agent 保留代理）---
+cursor-cdn.com
+downloads.cursor.com
+marketplace.cursorapi.com
 # --- Gemini 网页/App（API/AI Studio/NotebookLM 保留代理）---
 bard.google.com
 # --- xAI / Grok ---

@@ -8,6 +8,7 @@
         "anthropic.com",
         "antigravity-unleash.goog",
         "antigravity.google",
+        "api.meta.ai",
         "chat.com",
         "chatgpt.com",
         "clau.de",
@@ -17,6 +18,10 @@
         "claudemcpcontent.com",
         "claudeusercontent.com",
         "cloud.zed.dev",
+        "cursor.com",
+        "cursor.sh",
+        "cursorapi.com",
+        "cursorvm.com",
         "dev.meta.ai",
         "generativelanguage.googleapis.com",
         "makersuite.google.com",
@@ -31,8 +36,7 @@
         "sora.com",
         "suno.ai",
         "suno.com",
-        "udio.com",
-        "api.meta.ai"
+        "udio.com"
       ],
       "domain": [
         "ai.google.dev",
@@ -60,6 +64,7 @@
         "generativelanguage.googleapis.com",
         "makersuite.google.com",
         "notebook.google.com",
+        "notebook.googleapis.com",
         "notebooklm-pa.googleapis.com",
         "notebooklm.google",
         "notebooklm.google.com",
