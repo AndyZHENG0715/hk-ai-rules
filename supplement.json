@@ -50,7 +50,11 @@
         "antigravity-unleash.goog",
         "antigravity.google",
         "antigravity.googleapis.com",
+        "api-siri-prod.apple.com",
+        "apple-carry-relay.cloudflare.com",
+        "apple-relay.akamaized.net",
         "apple-relay.apple.com",
+        "apple-relay.mask.apple-dns.net",
         "chat.com",
         "chatgpt.com",
         "chatgpt.livekit.cloud",
@@ -62,10 +66,14 @@
         "claudeusercontent.com",
         "cloudaicompanion.googleapis.com",
         "cloudcode-pa.googleapis.com",
+        "cp4.cloudflare.com",
         "daily-cloudcode-pa.googleapis.com",
+        "gateway.icloud.com",
         "generativelanguage.googleapis.com",
         "gspe1-ssl.ls.apple.com",
+        "guzzoni.apple.com",
         "makersuite.google.com",
+        "mask-api.icloud.com",
         "notebook.google.com",
         "notebook.googleapis.com",
         "notebooklm-pa.googleapis.com",
@@ -81,7 +89,8 @@
         "production-openaicom-storage.azureedge.net",
         "servd-anthropic-website.b-cdn.net",
         "sora.com",
-        "webchannel-alkalimakersuite-pa.clients6.google.com"
+        "webchannel-alkalimakersuite-pa.clients6.google.com",
+        "x-ssl.ls.apple.com"
       ]
     }
   ]
