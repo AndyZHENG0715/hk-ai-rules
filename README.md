@@ -101,18 +101,36 @@ Add the remote rule-sets to your `route.rule_set`:
 
 ### 3. Clash / Mihomo Configuration
 
+Replace `AI` with your existing proxy group, such as a `url-test` group of eligible nodes. Keep the whitelist first. Use `MATCH,DIRECT` only as the final rule if you want other traffic to connect directly.
+
 ```yaml
 rule-providers:
-  hk-ai-blocked:
+  hk-ai-whitelist:
     type: http
-    behavior: domain
+    behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/AndyZHENG0715/hk-ai-rules/main/hk-ai-blocked.json"
-    path: ./ruleset/hk-ai-blocked.yaml
-    interval: 86400
+    url: "https://raw.githubusercontent.com/AndyZHENG0715/hk-ai-rules/main/mihomo/hk-ai-whitelist.yaml"
+    path: ./ruleset/hk-ai-whitelist.yaml
+    interval: 21600
+  ai-supplement:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://raw.githubusercontent.com/AndyZHENG0715/hk-ai-rules/main/mihomo/ai-supplement.yaml"
+    path: ./ruleset/ai-supplement.yaml
+    interval: 21600
+  hk-ai-upstream:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://raw.githubusercontent.com/AndyZHENG0715/hk-ai-rules/main/mihomo/hk-ai-upstream.yaml"
+    path: ./ruleset/hk-ai-upstream.yaml
+    interval: 21600
 
 rules:
-  - RULE-SET,hk-ai-blocked,PROXY
+  - RULE-SET,hk-ai-whitelist,DIRECT
+  - RULE-SET,ai-supplement,AI
+  - RULE-SET,hk-ai-upstream,AI
   - MATCH,DIRECT
 ```
 

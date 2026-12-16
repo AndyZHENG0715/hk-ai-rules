@@ -101,18 +101,36 @@
 
 ### 3. Clash / Mihomo 配置
 
+把 `AI` 替换为已有策略组名称，例如只包含可用节点的 `url-test` 组。白名单优先。如果希望其余流量直连，将 `MATCH,DIRECT` 放在所有规则末尾。
+
 ```yaml
 rule-providers:
-  hk-ai-blocked:
+  hk-ai-whitelist:
     type: http
-    behavior: domain
+    behavior: classical
     format: yaml
-    url: "https://raw.githubusercontent.com/AndyZHENG0715/hk-ai-rules/main/hk-ai-blocked.json"
-    path: ./ruleset/hk-ai-blocked.yaml
-    interval: 86400
+    url: "https://raw.githubusercontent.com/AndyZHENG0715/hk-ai-rules/main/mihomo/hk-ai-whitelist.yaml"
+    path: ./ruleset/hk-ai-whitelist.yaml
+    interval: 21600
+  ai-supplement:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://raw.githubusercontent.com/AndyZHENG0715/hk-ai-rules/main/mihomo/ai-supplement.yaml"
+    path: ./ruleset/ai-supplement.yaml
+    interval: 21600
+  hk-ai-upstream:
+    type: http
+    behavior: classical
+    format: yaml
+    url: "https://raw.githubusercontent.com/AndyZHENG0715/hk-ai-rules/main/mihomo/hk-ai-upstream.yaml"
+    path: ./ruleset/hk-ai-upstream.yaml
+    interval: 21600
 
 rules:
-  - RULE-SET,hk-ai-blocked,PROXY
+  - RULE-SET,hk-ai-whitelist,DIRECT
+  - RULE-SET,ai-supplement,AI
+  - RULE-SET,hk-ai-upstream,AI
   - MATCH,DIRECT
 ```
 
