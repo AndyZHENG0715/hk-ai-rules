@@ -5,10 +5,18 @@
 
 # --- GitHub Copilot ---
 copilot
-# --- Cursor 静态资源 / 下载及扩展市场（API、Web Agent、Cloud Agent 保留代理）---
+# --- Cursor, Context7, Muse, Dola ---
+cursor.com
+cursor.sh
+cursorapi.com
+cursorvm.com
 cursor-cdn.com
-downloads.cursor.com
-marketplace.cursorapi.com
+context7.com
+muse.ai
+dola.com
+cici.com
+ciciai.com
+ciciaicdn.com
 # --- Gemini 网页/App（API/AI Studio/NotebookLM 保留代理）---
 bard.google.com
 # --- xAI / Grok ---
@@ -34,13 +42,9 @@ cerebras
 midjourney
 # --- LMArena ---
 arena.ai
-# --- Meta AI ---
-meta.ai
 # --- Windsurf / Codeium ---
 windsurf
 codeium
-# --- Devin ---
-devin
 # --- Manus ---
 manus
 # --- Kimi / Moonshot 国际版 ---
