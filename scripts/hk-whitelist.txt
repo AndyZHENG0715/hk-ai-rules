@@ -5,7 +5,8 @@
 
 # --- GitHub Copilot ---
 copilot
-# --- Cursor, Context7, Muse, Dola ---
+# --- Cursor, Context7, Muse, Dola, TypeSafe ---
+typesafe.ai
 cursor.com
 cursor.sh
 cursorapi.com

@@ -52,6 +52,7 @@ payload:
   - "DOMAIN-SUFFIX,poe.com"
   - "DOMAIN-SUFFIX,poecdn.net"
   - "DOMAIN-SUFFIX,pplx.ai"
+  - "DOMAIN-SUFFIX,typesafe.ai"
   - "DOMAIN-SUFFIX,windsurf.build"
   - "DOMAIN-SUFFIX,windsurf.com"
   - "DOMAIN-SUFFIX,x.ai"
