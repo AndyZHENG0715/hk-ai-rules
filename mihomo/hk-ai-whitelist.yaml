@@ -47,6 +47,7 @@ payload:
   - "DOMAIN-SUFFIX,mistral.ai"
   - "DOMAIN-SUFFIX,moonshot.ai"
   - "DOMAIN-SUFFIX,muse.ai"
+  - "DOMAIN-SUFFIX,openrouter.ai"
   - "DOMAIN-SUFFIX,perplexity.ai"
   - "DOMAIN-SUFFIX,perplexity.com"
   - "DOMAIN-SUFFIX,poe.com"

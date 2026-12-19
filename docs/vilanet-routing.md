@@ -20,7 +20,7 @@ The ads rule comes from [`vilavpn/meta-rules-dat`](https://github.com/vilavpn/me
 
 ## Cursor and Gemini Notebook routing
 
-Cursor, Context7, Muse (muse.ai), and Dola including legacy Cici hosts go direct. Meta AI (meta.ai) and the Meta Model API (api.meta.ai), Devin, Vercel AI Gateway (ai-gateway.vercel.sh), OpenRouter, and Google AI Studio use the proxy. A third-party model request follows the hostname of its provider. The Vercel rule leaves unrelated deployments on vercel.sh and vercel.app alone.
+Cursor, Context7, OpenRouter, Muse (muse.ai), and Dola including legacy Cici hosts go direct. Meta AI (meta.ai) and the Meta Model API (api.meta.ai), Devin, Vercel AI Gateway (ai-gateway.vercel.sh), and Google AI Studio use the proxy. A third-party model request follows the hostname of its provider. The Vercel rule leaves unrelated deployments on vercel.sh and vercel.app alone.
 
 Gemini Notebook's REST API and MCP endpoint (`notebook.googleapis.com`) are explicitly proxied alongside the existing NotebookLM hosts. The current upstream rule set also proxies `gemini.google.com` and relevant Gemini API domains. Account eligibility, feature rollout, and server-side calls are not controlled by these route rules.
 
