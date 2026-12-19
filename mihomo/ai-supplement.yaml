@@ -73,6 +73,7 @@ payload:
   - "DOMAIN-SUFFIX,oaistatsig.com"
   - "DOMAIN-SUFFIX,oaiusercontent.com"
   - "DOMAIN-SUFFIX,openai.com"
+  - "DOMAIN-SUFFIX,openrouter.ai"
   - "DOMAIN-SUFFIX,sora.com"
   - "DOMAIN-SUFFIX,suno.ai"
   - "DOMAIN-SUFFIX,suno.com"
